@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="AEON — A new era">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0a1f44"/>
+      <stop offset="1" stop-color="#070f25"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="900" cy="200" r="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4c8bff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#4c8bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g transform="translate(90,200)">
+    <text x="0" y="0" fill="#9fb4e8" font-family="Inter, sans-serif" font-size="22" letter-spacing="6">COMING SOON</text>
+    <text x="0" y="120" fill="#ffffff" font-family="Space Grotesk, sans-serif" font-size="140" font-weight="700">AEON</text>
+    <text x="0" y="200" fill="#c7d5f2" font-family="Inter, sans-serif" font-size="36">A new era begins.</text>
+  </g>
+  <g transform="translate(940,140)">
+    <circle cx="120" cy="120" r="120" stroke="#4c8bff" stroke-width="2" fill="none"/>
+    <circle cx="120" cy="120" r="80" stroke="#4c8bff" stroke-width="1" opacity="0.5" fill="none"/>
+    <polygon points="120,40 200,210 40,210" fill="#4c8bff"/>
+  </g>
+</svg>

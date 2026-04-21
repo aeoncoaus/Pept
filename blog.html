@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The AEON journal — notes from the studio." />
+  <meta name="theme-color" content="#0a1f44" />
+  <title>Journal — AEON</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="AEON home">
+        <img src="assets/logo.svg" alt="" class="brand-mark" />
+        <span class="brand-word">AEON</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primaryMenu">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <ul class="nav-menu" id="primaryMenu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="blog.html" class="active">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#signup" class="nav-cta">Early Access</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow reveal">Journal</p>
+        <h1 class="reveal">Notes from the studio.</h1>
+        <p class="lede reveal">
+          Short writing on design, craft, and the path to launch. New entries appear here
+          as we have something worth saying.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="blog-filters reveal">
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="studio">Studio</button>
+          <button class="chip" data-filter="design">Design</button>
+          <button class="chip" data-filter="launch">Launch</button>
+        </div>
+
+        <div class="blog-list">
+          <article class="post-card reveal" data-category="studio">
+            <a href="blog/welcome.html" class="post-link">
+              <div class="post-media">
+                <div class="post-gradient post-gradient-1"></div>
+              </div>
+              <div class="post-body">
+                <div class="post-meta">
+                  <span class="tag">Studio</span>
+                  <time datetime="2026-04-18">April 18, 2026</time>
+                </div>
+                <h2>Welcome to AEON.</h2>
+                <p>Why we're building this, what you can expect, and how you can come along.</p>
+                <span class="read-more">Read note →</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="post-card reveal" data-category="design">
+            <a href="blog/on-quiet-design.html" class="post-link">
+              <div class="post-media">
+                <div class="post-gradient post-gradient-2"></div>
+              </div>
+              <div class="post-body">
+                <div class="post-meta">
+                  <span class="tag">Design</span>
+                  <time datetime="2026-04-10">April 10, 2026</time>
+                </div>
+                <h2>On quiet design.</h2>
+                <p>Why the loudest objects rarely earn their keep — and what we do instead.</p>
+                <span class="read-more">Read note →</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="post-card reveal" data-category="launch">
+            <a href="blog/the-first-drop.html" class="post-link">
+              <div class="post-media">
+                <div class="post-gradient post-gradient-3"></div>
+              </div>
+              <div class="post-body">
+                <div class="post-meta">
+                  <span class="tag">Launch</span>
+                  <time datetime="2026-03-30">March 30, 2026</time>
+                </div>
+                <h2>How the first drop works.</h2>
+                <p>Small runs, early access first, and why we're releasing in waves.</p>
+                <span class="read-more">Read note →</span>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <p class="blog-empty" hidden>No entries in this category yet — check back soon.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt signup-section" id="signup">
+      <div class="container signup-card reveal">
+        <div class="signup-copy">
+          <p class="eyebrow">Subscribe</p>
+          <h2>Get new entries in your inbox.</h2>
+          <p>We send a short email when a new journal entry goes up. Nothing else.</p>
+        </div>
+        <form class="signup-form" data-signup novalidate>
+          <div class="field">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@domain.com" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Subscribe</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <img src="assets/logo.svg" alt="" class="brand-mark" />
+          <span class="brand-word">AEON</span>
+        </a>
+        <p class="footer-tag">A new era of considered products.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Stay in touch</h4>
+        <ul>
+          <li><a href="#signup">Early Access</a></li>
+          <li><a href="mailto:hello@aeon.example">hello@aeon.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <small>&copy; <span id="year"></span> AEON. All rights reserved.</small>
+      <small>Built with care.</small>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

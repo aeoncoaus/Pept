@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="How the first AEON drop works — small runs, early access first, and why we release in waves." />
+  <meta name="theme-color" content="#0a1f44" />
+  <title>How the first drop works — AEON Journal</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html" aria-label="AEON home">
+        <img src="../assets/logo.svg" alt="" class="brand-mark" />
+        <span class="brand-word">AEON</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primaryMenu">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <ul class="nav-menu" id="primaryMenu">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../shop.html">Shop</a></li>
+          <li><a href="../blog.html" class="active">Blog</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../index.html#signup" class="nav-cta">Early Access</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="post-article">
+      <div class="container post-container">
+        <p class="eyebrow reveal"><a href="../blog.html" class="back-link">← Journal</a></p>
+        <header class="post-header reveal">
+          <div class="post-meta">
+            <span class="tag">Launch</span>
+            <time datetime="2026-03-30">March 30, 2026</time>
+            <span>· 3 min read</span>
+          </div>
+          <h1>How the first drop works.</h1>
+          <p class="lede">Small runs, early access first, and why we're releasing in waves.</p>
+        </header>
+
+        <div class="prose reveal">
+          <p>
+            The first drop is limited on purpose. We'd rather ship a small number of things
+            well than a large number of things poorly — especially for something we'd like
+            you to own for a long time.
+          </p>
+          <h2>How it will go</h2>
+          <ol>
+            <li><strong>Early access opens.</strong> The list is notified first with a short window to buy.</li>
+            <li><strong>Public opens.</strong> Any remaining pieces are offered publicly.</li>
+            <li><strong>We pause.</strong> We ship, listen, and prepare the next wave.</li>
+          </ol>
+          <h2>Why waves</h2>
+          <p>
+            Waves let us stay close to the people using the product. Feedback from the first
+            owners shapes the next version — and that is a better launch strategy than any
+            marketing plan.
+          </p>
+        </div>
+
+        <div class="post-cta reveal">
+          <a href="../index.html#signup" class="btn btn-primary">Join the early access list</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="../index.html">
+          <img src="../assets/logo.svg" alt="" class="brand-mark" />
+          <span class="brand-word">AEON</span>
+        </a>
+        <p class="footer-tag">A new era of considered products.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../shop.html">Shop</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Stay in touch</h4>
+        <ul>
+          <li><a href="../index.html#signup">Early Access</a></li>
+          <li><a href="mailto:hello@aeon.example">hello@aeon.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <small>&copy; <span id="year"></span> AEON. All rights reserved.</small>
+      <small>Built with care.</small>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

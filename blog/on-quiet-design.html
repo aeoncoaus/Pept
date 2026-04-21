@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="On quiet design — why the loudest objects rarely earn their keep." />
+  <meta name="theme-color" content="#0a1f44" />
+  <title>On quiet design — AEON Journal</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html" aria-label="AEON home">
+        <img src="../assets/logo.svg" alt="" class="brand-mark" />
+        <span class="brand-word">AEON</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primaryMenu">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <ul class="nav-menu" id="primaryMenu">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../shop.html">Shop</a></li>
+          <li><a href="../blog.html" class="active">Blog</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../index.html#signup" class="nav-cta">Early Access</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="post-article">
+      <div class="container post-container">
+        <p class="eyebrow reveal"><a href="../blog.html" class="back-link">← Journal</a></p>
+        <header class="post-header reveal">
+          <div class="post-meta">
+            <span class="tag">Design</span>
+            <time datetime="2026-04-10">April 10, 2026</time>
+            <span>· 2 min read</span>
+          </div>
+          <h1>On quiet design.</h1>
+          <p class="lede">The loudest objects rarely earn their keep. Here's what we do instead.</p>
+        </header>
+
+        <div class="prose reveal">
+          <p>
+            A design shouldn't have to introduce itself. The work of a good object is to
+            disappear — to fit the hand, the desk, the day — so your attention stays on
+            what you were doing in the first place.
+          </p>
+          <p>
+            That doesn't mean boring. It means restrained. Every detail earns its place by
+            doing a job. Nothing is there for decoration alone.
+          </p>
+          <h2>Three rules we keep</h2>
+          <ol>
+            <li>If you can remove it without losing the function, remove it.</li>
+            <li>If a material will age poorly, choose another.</li>
+            <li>If a feature only serves the launch, leave it out.</li>
+          </ol>
+          <p>
+            Quiet design is a discipline, not a style. We're trying to practice it here.
+          </p>
+        </div>
+
+        <div class="post-cta reveal">
+          <a href="../index.html#signup" class="btn btn-primary">Join the early access list</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="../index.html">
+          <img src="../assets/logo.svg" alt="" class="brand-mark" />
+          <span class="brand-word">AEON</span>
+        </a>
+        <p class="footer-tag">A new era of considered products.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../shop.html">Shop</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Stay in touch</h4>
+        <ul>
+          <li><a href="../index.html#signup">Early Access</a></li>
+          <li><a href="mailto:hello@aeon.example">hello@aeon.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <small>&copy; <span id="year"></span> AEON. All rights reserved.</small>
+      <small>Built with care.</small>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" id="toast"></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>
